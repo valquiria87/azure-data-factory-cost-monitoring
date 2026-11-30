@@ -79,7 +79,13 @@ A ausência de execuções é esperada nesta etapa: nenhum pipeline foi criado o
 
 Na captura, o portal informa que não há custo relatado durante o período selecionado, mas os indicadores aparecem sem valor numérico. Portanto, a imagem não comprova um total de US$ 0,00. A consulta é uma evidência pontual, não uma garantia de custo futuro nem um limite de gastos.
 
-### 5. Confirmação da implantação\n\n![Implantação do Azure Data Factory concluída](images/05-deployment-success.png)\n\nA tela confirma que a implantação do grupo de recursos foi concluída com sucesso.\n\n## Controle de custos e boas práticas
+### 5. Confirmação da implantação
+
+![Implantação do Azure Data Factory concluída](images/05-deployment-success.png)
+
+A tela confirma que a implantação do grupo de recursos foi concluída com sucesso.
+
+## Controle de custos e boas práticas
 
 Como o ambiente foi criado para fins de estudo, foram adotadas precauções para evitar consumo desnecessário:
 
