@@ -27,7 +27,7 @@ O objetivo desta entrega foi provisionar uma instância do **Azure Data Factory 
 - Região selecionada: **East US**.
 - Abertura do Azure Data Factory Studio.
 - Acesso ao painel **Monitor** para conhecer a área de acompanhamento de execuções.
-- Consulta à **Análise de custos** da assinatura, que apresentava **US$ 0,00** no momento da verificação.
+- Consulta à **Análise de custos** da assinatura. Na captura registrada, o portal informa que não há custo relatado no período selecionado e não apresenta um valor numérico.
 
 ## Arquitetura da etapa entregue
 
@@ -57,7 +57,7 @@ O painel **Monitor** do Data Factory acompanha execuções e atividades de pipel
 
 ## Evidências do projeto
 
-As capturas de tela serão organizadas na pasta `images/`. Os nomes abaixo definem o padrão esperado para os arquivos:
+As capturas de tela do ambiente foram organizadas na pasta `images/`:
 
 ### 1. Resource Group e recurso provisionado
 
@@ -77,9 +77,9 @@ A ausência de execuções é esperada nesta etapa: nenhum pipeline foi criado o
 
 ![Análise de custos da assinatura](images/04-cost-analysis.png)
 
-O valor de **US$ 0,00** corresponde ao que era exibido na consulta realizada, no período e escopo selecionados. Esse registro é uma evidência pontual, não uma garantia de custo futuro nem um limite de gastos.
+Na captura, o portal informa que não há custo relatado durante o período selecionado, mas os indicadores aparecem sem valor numérico. Portanto, a imagem não comprova um total de US$ 0,00. A consulta é uma evidência pontual, não uma garantia de custo futuro nem um limite de gastos.
 
-## Controle de custos e boas práticas
+### 5. Confirmação da implantação\n\n![Implantação do Azure Data Factory concluída](images/05-deployment-success.png)\n\nA tela confirma que a implantação do grupo de recursos foi concluída com sucesso.\n\n## Controle de custos e boas práticas
 
 Como o ambiente foi criado para fins de estudo, foram adotadas precauções para evitar consumo desnecessário:
 
